@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { redirect } from "next/navigation"
 import { ArrowLeft } from "lucide-react"
-
+// /add
 import { BookingForm } from "@/components/site/booking-form"
 import { Navbar } from "@/components/site/navbar"
 import { authPathWithReturn } from "@/lib/auth-redirect"

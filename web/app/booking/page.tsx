@@ -12,7 +12,7 @@ import { readTrainSearchParams, trainSearchQuery } from "@/lib/train-search"
 export const metadata: Metadata = {
   title: "Booking",
 }
-
+//add
 type BookingPageProps = {
   searchParams: Promise<Record<string, string | string[] | undefined>>
 }

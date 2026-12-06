@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 type BookingPageProps = {
   searchParams: Promise<Record<string, string | string[] | undefined>>
 }
-
+//add
 function bookingHrefFromParams(
   params: Record<string, string | string[] | undefined>
 ) {

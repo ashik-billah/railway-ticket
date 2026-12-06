@@ -8,7 +8,7 @@ import { Navbar } from "@/components/site/navbar"
 import { authPathWithReturn } from "@/lib/auth-redirect"
 import { getServerSession } from "@/lib/session"
 import { readTrainSearchParams, trainSearchQuery } from "@/lib/train-search"
-
+//add
 export const metadata: Metadata = {
   title: "Booking",
 }

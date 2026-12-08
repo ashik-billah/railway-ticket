@@ -55,7 +55,7 @@ export default async function BookingPage({ searchParams }: BookingPageProps) {
     Number.isFinite(seatsLeft) && seatsLeft >= 1
       ? Math.min(Math.trunc(seatsLeft), 100)
       : undefined
-
+//add
   return (
     <>
       <Navbar />

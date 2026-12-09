@@ -76,7 +76,7 @@ export default async function BookingPage({ searchParams }: BookingPageProps) {
             Add the ticket quantity and one name per passenger. Your booking is
             saved as pending payment.
           </p>
-
+//add
           {trainId ? (
             <BookingForm
               key={`${trainId}-${maxQuantity ?? "none"}-${criteria.passengers}`}
